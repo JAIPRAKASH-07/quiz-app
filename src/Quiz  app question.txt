@@ -1,0 +1,342 @@
+const quizData = [
+  {
+    question: "What is the capital of France?",
+    options: ["Paris", "Berlin", "Madrid", "Lisbon"],
+    answer: "Paris",
+  },
+  {
+    question: "Which language is used for web development?",
+    options: ["Python", "JavaScript", "C++", "Java"],
+    answer: "JavaScript",
+  },
+  {
+    question: "What is 2 + 2?",
+    options: ["3", "4", "5", "6"],
+    answer: "4",
+  },
+  {
+    question: "Which planet is known as the Red Planet?",
+    options: ["Earth", "Venus", "Mars", "Jupiter"],
+    answer: "Mars",
+  },
+  {
+    question: "Who wrote 'Romeo and Juliet'?",
+    options: ["William Shakespeare", "Mark Twain", "Charles Dickens", "Jane Austen"],
+    answer: "William Shakespeare",
+  },
+  {
+    question: "What is the largest mammal on Earth?",
+    options: ["Elephant", "Blue Whale", "Giraffe", "Great White Shark"],
+    answer: "Blue Whale",
+  },
+  {
+    question: "What is the chemical symbol for water?",
+    options: ["H2O", "O2", "CO2", "NaCl"],
+    answer: "H2O",
+  },
+  {
+    question: "What is the capital of Japan?",
+    options: ["Tokyo", "Beijing", "Seoul", "Bangkok"],
+    answer: "Tokyo",
+  },
+  {
+    question: "Which year did World War II end?",
+    options: ["1945", "1939", "1918", "1965"],
+    answer: "1945",
+  },
+  {
+    question: "What is the square root of 64?",
+    options: ["6", "7", "8", "9"],
+    answer: "8",
+  },
+  {
+    question: "Which programming language is used for React.js?",
+    options: ["Python", "C#", "JavaScript", "Ruby"],
+    answer: "JavaScript",
+  },
+  {
+    question: "Who painted the Mona Lisa?",
+    options: ["Leonardo da Vinci", "Vincent van Gogh", "Pablo Picasso", "Claude Monet"],
+    answer: "Leonardo da Vinci",
+  },
+  {
+    question: "What is the fastest land animal?",
+    options: ["Cheetah", "Lion", "Horse", "Leopard"],
+    answer: "Cheetah",
+  },
+  {
+    question: "What is the boiling point of water in Celsius?",
+    options: ["90°C", "100°C", "120°C", "80°C"],
+    answer: "100°C",
+  },
+  {
+    question: "Who invented the telephone?",
+    options: ["Alexander Graham Bell", "Thomas Edison", "Nikola Tesla", "Marie Curie"],
+    answer: "Alexander Graham Bell",
+  },
+  {
+    question: "What is the hardest natural substance on Earth?",
+    options: ["Diamond", "Gold", "Iron", "Graphite"],
+    answer: "Diamond",
+  },
+  {
+    question: "Which gas do plants primarily use during photosynthesis?",
+    options: ["Oxygen", "Carbon Dioxide", "Nitrogen", "Hydrogen"],
+    answer: "Carbon Dioxide",
+  },
+  {
+    question: "Who discovered gravity?",
+    options: ["Isaac Newton", "Albert Einstein", "Galileo Galilei", "Marie Curie"],
+    answer: "Isaac Newton",
+  },
+  {
+    question: "What is the largest ocean on Earth?",
+    options: ["Atlantic Ocean", "Indian Ocean", "Pacific Ocean", "Arctic Ocean"],
+    answer: "Pacific Ocean",
+  },
+  {
+    question: "What is the chemical symbol for gold?",
+    options: ["Au", "Ag", "Go", "Pt"],
+    answer: "Au",
+  },
+  {
+    question: "How many continents are there on Earth?",
+    options: ["5", "6", "7", "8"],
+    answer: "7",
+  },
+  {
+    question: "Who was the first President of the United States?",
+    options: ["George Washington", "Thomas Jefferson", "Abraham Lincoln", "John Adams"],
+    answer: "George Washington",
+  },
+  {
+    question: "What is the smallest prime number?",
+    options: ["1", "2", "3", "5"],
+    answer: "2",
+  },
+  {
+    question: "What is the largest planet in our solar system?",
+    options: ["Earth", "Saturn", "Jupiter", "Neptune"],
+    answer: "Jupiter",
+  },
+  {
+    question: "What is the process of water turning into vapor called?",
+    options: ["Condensation", "Evaporation", "Precipitation", "Transpiration"],
+    answer: "Evaporation",
+  },
+  {
+    question: "What is the largest country by area?",
+    options: ["Canada", "United States", "China", "Russia"],
+    answer: "Russia",
+  },
+  {
+    question: "Who was the first man on the moon?",
+    options: ["Buzz Aldrin", "Neil Armstrong", "Yuri Gagarin", "John Glenn"],
+    answer: "Neil Armstrong",
+  },
+  {
+    question: "What is the main ingredient in guacamole?",
+    options: ["Tomato", "Avocado", "Onion", "Pepper"],
+    answer: "Avocado",
+  },
+  {
+    question: "Which of these is a prime number?",
+    options: ["4", "6", "9", "11"],
+    answer: "11",
+  },
+  {
+    question: "Who developed the theory of relativity?",
+    options: ["Isaac Newton", "Nikola Tesla", "Albert Einstein", "Galileo Galilei"],
+    answer: "Albert Einstein",
+  },
+  {
+    question: "What is the tallest mountain in the world?",
+    options: ["Mount Kilimanjaro", "Mount Everest", "Mount Fuji", "Mount Elbrus"],
+    answer: "Mount Everest",
+  },
+  {
+    question: "What is the speed of light?",
+    options: ["300,000 km/s", "150,000 km/s", "100,000 km/s", "500,000 km/s"],
+    answer: "300,000 km/s",
+  },
+  {
+    question: "Which element has the chemical symbol 'O'?",
+    options: ["Oxygen", "Osmium", "Ozone", "Opium"],
+    answer: "Oxygen",
+  },
+  {
+    question: "How many states are there in the United States?",
+    options: ["50", "51", "52", "49"],
+    answer: "50",
+  },
+  {
+    question: "What is the most common blood type?",
+    options: ["O+", "A+", "B+", "AB+"],
+    answer: "O+",
+  },
+  {
+    question: "Which planet is closest to the Sun?",
+    options: ["Mercury", "Venus", "Earth", "Mars"],
+    answer: "Mercury",
+  },
+  {
+    question: "Who invented the lightbulb?",
+    options: ["Nikola Tesla", "Alexander Graham Bell", "Thomas Edison", "Albert Einstein"],
+    answer: "Thomas Edison",
+  },
+  {
+    question: "Which metal is liquid at room temperature?",
+    options: ["Mercury", "Iron", "Gold", "Silver"],
+    answer: "Mercury",
+  },
+  {
+    question: "What is the symbol for the element silver?",
+    options: ["Si", "Ag", "Au", "Pb"],
+    answer: "Ag",
+  },
+  {
+    question: "Which city is known as the Big Apple?",
+    options: ["Los Angeles", "Chicago", "New York City", "San Francisco"],
+    answer: "New York City",
+  },
+  {
+    question: "Which animal is the largest living species of turtle?",
+    options: ["Leatherback", "Green Turtle", "Loggerhead", "Hawksbill"],
+    answer: "Leatherback",
+  },
+  {
+    question: "What is the capital of Canada?",
+    options: ["Ottawa", "Toronto", "Vancouver", "Montreal"],
+    answer: "Ottawa",
+  },
+  {
+    question: "What is the main gas in Earth's atmosphere?",
+    options: ["Oxygen", "Carbon Dioxide", "Nitrogen", "Hydrogen"],
+    answer: "Nitrogen",
+  },
+  {
+    question: "Who painted the Sistine Chapel ceiling?",
+    options: ["Leonardo da Vinci", "Vincent van Gogh", "Pablo Picasso", "Michelangelo"],
+    answer: "Michelangelo",
+  },
+  {
+    question: "What is the capital of Italy?",
+    options: ["Rome", "Venice", "Milan", "Florence"],
+    answer: "Rome",
+  },
+  {
+    question: "What is the symbol for the element iron?",
+    options: ["Fe", "Ir", "In", "I"],
+    answer: "Fe",
+  },
+  {
+    question: "Which element is known as the 'king of metals'?",
+    options: ["Gold", "Silver", "Copper", "Platinum"],
+    answer: "Gold",
+  },
+  {
+    question: "Who was the first woman to fly solo across the Atlantic Ocean?",
+    options: ["Amelia Earhart", "Harriet Quimby", "Bessie Coleman", "Jacqueline Cochran"],
+    answer: "Amelia Earhart",
+  },
+  {
+    question: "Which country is known as the Land of the Rising Sun?",
+    options: ["China", "Japan", "South Korea", "Thailand"],
+    answer: "Japan",
+  },
+  {
+    question: "Which planet is known as the gas giant?",
+    options: ["Earth", "Jupiter", "Mars", "Venus"],
+    answer: "Jupiter",
+  },
+  {
+    question: "What is the largest island in the world?",
+    options: ["Greenland", "Australia", "New Guinea", "Borneo"],
+    answer: "Greenland",
+  },
+  {
+    question: "Which element has the atomic number 1?",
+    options: ["Oxygen", "Carbon", "Hydrogen", "Helium"],
+    answer: "Hydrogen",
+  },
+  {
+    question: "Who was the first female Prime Minister of the United Kingdom?",
+    options: ["Margaret Thatcher", "Theresa May", "Elizabeth II", "Queen Victoria"],
+    answer: "Margaret Thatcher",
+  },
+  {
+    question: "What is the chemical symbol for silver?",
+    options: ["Ag", "Au", "Si", "Sb"],
+    answer: "Ag",
+  },
+  {
+    question: "What is the national sport of Canada?",
+    options: ["Baseball", "Basketball", "Ice Hockey", "Lacrosse"],
+    answer: "Ice Hockey",
+  },
+  {
+    question: "Which country invented the telephone?",
+    options: ["England", "United States", "France", "Germany"],
+    answer: "United States",
+  },
+  {
+    question: "What is the capital of Brazil?",
+    options: ["Brasilia", "Rio de Janeiro", "Sao Paulo", "Salvador"],
+    answer: "Brasilia",
+  },
+  {
+    question: "What is the tallest tree species on Earth?",
+    options: ["Sequoia", "Redwood", "Oak", "Pine"],
+    answer: "Redwood",
+  },
+  {
+    question: "What is the currency of Japan?",
+    options: ["Yuan", "Won", "Yen", "Ringgit"],
+    answer: "Yen",
+  },
+  {
+    question: "What is the longest river in the world?",
+    options: ["Amazon", "Nile", "Yangtze", "Mississippi"],
+    answer: "Amazon",
+  },
+  {
+    question: "Which animal is known as the king of the jungle?",
+    options: ["Lion", "Tiger", "Elephant", "Giraffe"],
+    answer: "Lion",
+  },
+  {
+    question: "What is the color of the sun?",
+    options: ["Yellow", "White", "Red", "Orange"],
+    answer: "White",
+  },
+  {
+    question: "Which gas do humans breathe in to survive?",
+    options: ["Oxygen", "Nitrogen", "Hydrogen", "Carbon Dioxide"],
+    answer: "Oxygen",
+  },
+  {
+    question: "Which continent is known as the Dark Continent?",
+    options: ["Africa", "Asia", "Europe", "Australia"],
+    answer: "Africa",
+  },
+  {
+    question: "Which city is home to the Eiffel Tower?",
+    options: ["Berlin", "London", "Paris", "Rome"],
+    answer: "Paris",
+  },
+  {
+    question: "Which planet is known as the 'Earth's twin'?",
+    options: ["Venus", "Mars", "Mercury", "Neptune"],
+    answer: "Venus",
+  },
+  {
+    question: "Which body of water separates Europe and Africa?",
+    options: ["Atlantic Ocean", "Mediterranean Sea", "Red Sea", "Black Sea"],
+    answer: "Mediterranean Sea",
+  },
+  {
+    question: "Who is known as the father of modern physics?",
+    options: ["Isaac Newton", "Albert Einstein", "Niels Bohr", "Galileo Galilei"],
+    answer: "Albert Einstein",
+  },
+];
